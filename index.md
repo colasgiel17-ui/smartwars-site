@@ -1,0 +1,1 @@
+Politique de confidentialité — SmartWars SmartWars ne collecte, ne stocke et ne transmet aucune donnée personnelle. Toutes les sauvegardes restent sur votre appareil. Le mode multijoueur fonctionne en pair-à-pair sur le réseau local, sans serveur ni compte. Aucun service tiers d'analyse ou de publicité n'est intégré. Contact : [ton email]
